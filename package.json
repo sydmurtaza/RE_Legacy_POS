@@ -1,0 +1,21 @@
+{
+  "name": "pos-system",
+  "version": "1.0.0",
+  "description": "Complete Point of Sale System with Spring Boot Backend and React Frontend",
+  "scripts": {
+    "start": "./start.sh",
+    "stop": "./stop.sh",
+    "restart": "./start.sh restart",
+    "status": "./start.sh status"
+  },
+  "keywords": [
+    "pos",
+    "point-of-sale",
+    "spring-boot",
+    "react",
+    "postgresql"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
